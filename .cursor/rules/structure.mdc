@@ -1,0 +1,24 @@
+---
+alwaysApply: true
+---
+
+структура проекта будет выглядеть так
+это все страницы и навигация между ними
+
+Homepage - первая начальная страница, на ней есть переход на Loanpage, callmebackpage, loginpage, howtopaypage, locationpage, contactuspage. После входа в систему появляется еще 4 пути applicationslistpage, loanslistpage, profilepage, loanpage.
+loanpage - страница с интерактивным выджетом для переключения нескольких экранов. Будет 4 переключения productcategories, calculator, registration, confirmation
+c confirmation переход по условию будет либо на homepage либо на passwordpage
+passwordpage - страница с паролем которая когда пароль задан должна будет появляется при запуске приложения перед homapage если пароля нет то на странице нужно будет создать пароль а следом подтвердить его, после повтора пароля есть переход на страницу biometrixpage
+biometrixpage - страница работает точно также как и passwordpage только пароль обязателен а биометрик нет и его можно скипнуть перейдя сразу на homepage
+applicationslistpage - страница для просмотра дел
+loanslistpage - страница для просмотра счетов, у счетов можно нажать на details и перейти на loandetailspage
+loandetailspage - страница дял просмотра деталей счета, есть ссылки на две инструкции paymentinstructionpage, extensioninstructionpage
+loginpage - страница авторизации с выходом на homepage, registrationpage, resetpasswordpage
+registrationpage - регистрация в систему с с всплывающим окном для ввода пароля приходящего на телефон. после регистрации переход на loanpage
+resetpasswordpage - страница для задачи нового пароля
+howtopaypage - страница с инструкциями
+callmebackpage - странциа для связи с администратором с виджетом с тремя экранами. shedule и immediatly переключаются виджетом и confirmation появляется после и имеет переход на homepage
+contactuspage - страница с информацией о админе с переходом на locationpage
+locationpage - страница с виджетом для переключения двух экранов map и locations. у locations можно нажать на отдел и откроется branchdetail
+
+это просто переходы между страницами просто помни об этом, но не создавай заранее страницы пока я не попросил
